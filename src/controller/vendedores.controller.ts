@@ -52,21 +52,4 @@ export class VendedorController {
             res.status(500).json({ message: 'Ocorreu um erro no servidor', errorMessage: 'Erro desconhecido' })
         }
     }
-
-    // excluir = async (req: Request, res: Response) => {
-    //     try {
-    //         const id = Number(req.query.id);
-    //         const excluir = await this._service.excluir(id);
-    //         if (isNaN(id) || !id || id < 1) {
-    //             return res.status(400).json({ message: 'O id digitado é inválido' })
-    //         }
-    //         res.status(200).json({ excluir });
-    //     } catch (error) {
-    //         console.error(error);
-    //         if (error instanceof Error) {
-    //             res.status(500).json({ message: 'Ocorreu um erro no servidor', errorMessage: error.message })
-    //         }
-    //         res.status(500).json({ message: 'Ocorreu um erro no servidor', errorMessage: 'Erro desconhecido' })
-    //     }
-    // }
 } 

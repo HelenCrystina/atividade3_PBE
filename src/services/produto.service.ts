@@ -17,8 +17,8 @@ export class ProdutoService {
     }
 
     async editar(nome: string, preco: number, imagem: string, idCategoria: number, idProduto: number) {
-        const categoria = Produto.editar(nome, preco, imagem, idCategoria, idProduto);
-        return await this._repository.update(idProduto, categoria);
+        const produto = Produto.editar(nome, preco, imagem, idCategoria, idProduto);
+        return await this._repository.update(idProduto, produto);
     }
 
     // async excluir(idAluno: number) {
